@@ -31,7 +31,7 @@ src/
     hl/           # Hyperliquid perp markets (232 markets)
     anthropic/    # AI chat + trade execution
     explorer/     # On-chain transaction history
-    synth/        # UnihoodSynth contract interaction
+    synth/        # CommoditexSynth contract interaction
     chain/        # Robinhood Chain stats
     logos/        # Asset logo serving
     tx/           # Transaction submission
