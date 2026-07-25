@@ -59,4 +59,3 @@ lib/
 | GET | `/api/explorer/swaps` | On-chain swap history |
 | GET | `/api/chain/stats` | Robinhood Chain stats |
 | GET | `/api/logos/:symbol` | Asset logo image |
-
