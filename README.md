@@ -60,6 +60,3 @@ lib/
 | GET | `/api/chain/stats` | Robinhood Chain stats |
 | GET | `/api/logos/:symbol` | Asset logo image |
 
-## Author
-
-[@commoditexdev](https://github.com/commoditexdev)
